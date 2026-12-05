@@ -60,15 +60,27 @@
   margin: 0 auto;
 }
 .img {
-  & img {
-    max-width: 620px;
+  width: min(620px, 42%);
+  flex-shrink: 0;
+
+  > div:first-child {
+    overflow: hidden;
     height: 320px;
+  }
+
+  & img {
+    width: 100%;
+    height: 320px;
+    max-width: none;
+    object-fit: cover;
+    object-position: top center;
+    display: block;
   }
   .two,
   .three,
   .four {
     top: 0rem;
-    width: 620px;
+    width: 100%;
     height: 320px;
   }
 
@@ -94,63 +106,17 @@
     border: 2px solid rgba(255, 255, 255, 0.518);
   }
 }
-@media (max-width: 1400px) {
-  .img {
-    width: 1150px;
-    & img {
-      max-width: 500px;
-    }
-    .two,
-    .three,
-    .four {
-      width: 500px;
-    }
-  }
-}
 @media (max-width: 1300px) {
   .main {
     font-size: 0.85rem;
-    width: 80%;
   }
   .img {
-    width: 680px;
-    & img {
-      max-width: 480px;
-    }
-    .two,
-    .three,
-    .four {
-      width: 480px;
-    }
-  }
-}
-@media (max-width: 1200px) {
-  .img {
-    width: 520px;
-    & img {
-      max-width: 380px;
-    }
-    .two,
-    .three,
-    .four {
-      width: 380px;
-    }
+    width: min(480px, 44%);
   }
 }
 @media (max-width: 1100px) {
-  .main {
-    width: 60%;
-  }
   .img {
-    width: 380px;
-    & img {
-      max-width: 375px;
-    }
-    .two,
-    .three,
-    .four {
-      width: 370px;
-    }
+    width: min(380px, 46%);
   }
 }
 @media (max-width: 1000px) {
@@ -159,14 +125,6 @@
   }
   .img {
     width: 360px;
-    & img {
-      width: 100%;
-    }
-    .two,
-    .three,
-    .four {
-      width: 340px;
-    }
   }
 }
 @media only screen and (max-width: 715px) {
@@ -178,27 +136,10 @@
     .main {
       width: 100%;
       padding: 0;
-      margin-top: -5rem;
+      margin-top: 1rem;
     }
     .img {
-      width: auto;
-      & img {
-        max-width: 100%;
-      }
-      .two,
-      .three,
-      .four {
-        display: none;
-      }
-    }
-  }
-}
-
-@media only screen and (max-width: 480px) {
-  .center {
-    .img {
-      width: auto;
-      height: auto;
+      width: 100%;
       .two,
       .three,
       .four {
