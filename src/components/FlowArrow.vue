@@ -105,13 +105,13 @@ onBeforeUnmount(() => {
   max-width: 1280px;
   width: 100%;
   padding: 0 30px;
-  margin: -2.5rem auto;
+  margin: 2.5rem auto 3.5rem;
   pointer-events: none;
 }
 
 .flow-arrow svg {
   width: 100%;
-  height: 7.5rem;
+  height: 10rem;
   display: block;
 }
 

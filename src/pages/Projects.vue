@@ -36,7 +36,7 @@ import Wakeb from "@/companies/Wakeb.vue";
   flex-direction: column;
   align-items: center;
   justify-content: center;
-  gap: 1rem;
+  gap: 3rem;
 }
 html.dark {
   .continer {

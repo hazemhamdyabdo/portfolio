@@ -57,6 +57,7 @@ const responsibilities = [
   width: 84%;
   gap: 2rem;
   margin: 0 auto;
+  padding-bottom: 1.5rem;
 }
 .img {
   width: min(620px, 42%);
