@@ -11,41 +11,37 @@ const responsibilities = [
 </script>
 
 <template>
-  <section class="continer">
-    <div class="brand-panel" aria-hidden="true">
-      <div class="brand-glow" />
-      <div class="brand-content">
-        <p class="brand-kicker">Previous role</p>
-        <h2 class="brand-name">WAKEB</h2>
-        <p class="brand-tag">
-          AI · Data visualization · Real-time maps &amp; charts
-        </p>
+  <section class="center">
+    <div class="img" relative mb-30>
+      <div b="~ solid 2">
+        <img src="@/assets/Wakeb.png" alt="Wakeb homepage" />
+      </div>
+      <div class="two" absolute></div>
+      <div class="three" absolute></div>
+      <div class="four" absolute></div>
+    </div>
+
+    <div font-base flex="~ col" gap-3 pt-5 class="main">
+      <h2 dark:text-white font-600>
         <a
-          class="brand-link"
-          href="https://wakeb.tech/services-and-solutions/project/dvs-system"
+          href="https://wakeb.tech/"
+          dark:n-link-text
           target="_blank"
           rel="noopener noreferrer"
         >
-          Explore DVS System →
-        </a>
-      </div>
-    </div>
-    <div flex="~ col" gap-2 pt-5 class="content">
-      <h3 dark:text-white font-600>
-        <a href="https://wakeb.tech/" dark:n-link-text target="_blank" rel="noopener noreferrer">
           @Wakeb_Data
         </a>
         <span class="role-meta" op60 text-sm font-500 ml-2>
           Senior Frontend · Jul 2024 – Aug 2026
         </span>
-      </h3>
+      </h2>
       <p font-base>
         At Wakeb, I build frontend systems for AI-driven data products—interactive
         dashboards, annotation tooling, and map-heavy visualizations on Vue.js and
         TypeScript.
       </p>
       <div>
-        <h4 third-head mb-4>My Responsibilities</h4>
+        <h4 third-head>My Responsibilities</h4>
         <ul font-base list-circle space-y-2>
           <li v-for="item in responsibilities" :key="item">{{ item }}</li>
         </ul>
@@ -55,135 +51,105 @@ const responsibilities = [
 </template>
 
 <style scoped lang="scss">
-.continer {
+.center {
   display: flex;
   justify-content: space-between;
   width: 84%;
-  border-radius: 8px;
-  overflow: hidden;
   gap: 2rem;
   margin: 0 auto;
 }
+.img {
+  width: min(620px, 42%);
+  flex-shrink: 0;
 
-.brand-panel {
-  position: relative;
-  min-width: min(42%, 420px);
-  min-height: 280px;
-  border-radius: 8px;
-  overflow: hidden;
-  border: 2px solid rgba(0, 0, 0, 0.85);
-  background:
-    radial-gradient(circle at 20% 20%, rgba(56, 189, 248, 0.28), transparent 45%),
-    radial-gradient(circle at 80% 70%, rgba(16, 185, 129, 0.22), transparent 40%),
-    linear-gradient(145deg, #0b1220 0%, #102a43 55%, #0f172a 100%);
-  color: #e8f1ff;
-  display: flex;
-  align-items: flex-end;
-}
+  > div:first-child {
+    overflow: hidden;
+    height: 320px;
+  }
 
-html:not(.dark) .brand-panel {
-  border-color: rgba(20, 17, 17, 0.8);
-}
+  & img {
+    width: 100%;
+    height: 320px;
+    max-width: none;
+    object-fit: cover;
+    object-position: top center;
+    display: block;
+  }
+  .two,
+  .three,
+  .four {
+    top: 0rem;
+    width: 100%;
+    height: 320px;
+  }
 
-.brand-glow {
-  position: absolute;
-  inset: 0;
-  background-image:
-    linear-gradient(rgba(255, 255, 255, 0.04) 1px, transparent 1px),
-    linear-gradient(90deg, rgba(255, 255, 255, 0.04) 1px, transparent 1px);
-  background-size: 28px 28px;
-  opacity: 0.7;
-  pointer-events: none;
-}
-
-.brand-content {
-  position: relative;
-  z-index: 1;
-  padding: 1.5rem;
-  display: flex;
-  flex-direction: column;
-  gap: 0.4rem;
-}
-
-.brand-kicker {
-  text-transform: uppercase;
-  letter-spacing: 0.12em;
-  font-size: 0.72rem;
-  opacity: 0.7;
-  font-weight: 600;
-}
-
-.brand-name {
-  font-size: 2.4rem;
-  font-weight: 800;
-  letter-spacing: 0.04em;
-  line-height: 1;
-}
-
-.brand-tag {
-  font-size: 0.95rem;
-  opacity: 0.85;
-  max-width: 18rem;
-  line-height: 1.45;
-}
-
-.brand-link {
-  margin-top: 0.6rem;
-  width: fit-content;
-  font-weight: 700;
-  text-decoration: underline;
-  text-underline-offset: 0.2rem;
-  color: #9ed7ff;
+  .two {
+    right: 0.8rem;
+    top: 0.8rem;
+    z-index: -1;
+    background-color: black;
+    border: 2px solid rgba(255, 255, 255, 0.918);
+  }
+  .three {
+    right: 1.5rem;
+    top: 1.5rem;
+    z-index: -2;
+    background-color: black;
+    border: 2px solid rgba(255, 255, 255, 0.718);
+  }
+  .four {
+    right: 2rem;
+    top: 2rem;
+    z-index: -3;
+    background-color: black;
+    border: 2px solid rgba(255, 255, 255, 0.518);
+  }
 }
 
 .role-meta {
   display: inline-block;
 }
 
-@media only screen and (max-width: 1407px) {
-  .content {
-    font-size: 1em;
+@media (max-width: 1300px) {
+  .main {
+    font-size: 0.85rem;
+  }
+  .img {
+    width: min(480px, 44%);
   }
 }
-@media only screen and (max-width: 1235px) {
-  .content {
-    font-size: 0.9em;
+@media (max-width: 1100px) {
+  .img {
+    width: min(380px, 46%);
   }
 }
-@media only screen and (max-width: 1166px) {
-  .content {
-    font-size: 0.85em;
+@media (max-width: 1000px) {
+  .center {
+    padding-left: 8rem;
   }
-}
-@media only screen and (max-width: 1001px) {
-  .content {
-    font-size: 0.8em;
-  }
-}
-@media only screen and (max-width: 941px) {
-  .content {
-    font-size: 0.75em;
-  }
-}
-@media only screen and (max-width: 794px) {
-  .content {
-    font-size: 0.7em;
+  .img {
+    width: 360px;
   }
 }
 @media only screen and (max-width: 715px) {
-  .continer {
+  .center {
     flex-direction: column;
-    gap: 0;
     width: 80%;
-
-    & .content {
-      padding: 6px;
+    gap: 0;
+    padding: 0;
+    .main {
+      width: 100%;
+      padding: 0;
+      margin-top: 1rem;
     }
-  }
-
-  .brand-panel {
-    min-width: 100%;
-    min-height: 220px;
+    .img {
+      width: 100%;
+      .two,
+      .three,
+      .four {
+        display: none;
+      }
+    }
   }
 
   .role-meta {

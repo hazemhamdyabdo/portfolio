@@ -3,8 +3,7 @@ import Ayvo from "@/companies/Ayvo.vue";
 import MegaSoft from "@/companies/MegaSoft.vue";
 import ITGoals from "@/companies/ITGoals.vue";
 import Sable from "@/companies/Sable.vue";
-import DownLeftArrow from "@/components/DownLeftArrow.vue";
-import DownRightArrow from "@/components/DownRightArrow.vue";
+import FlowArrow from "@/components/FlowArrow.vue";
 import Hectar from "@/companies/Hectar.vue";
 import Dream from "@/companies/Dream.vue";
 import Grapvine from "@/companies/Grapvine.vue";
@@ -13,24 +12,20 @@ import Wakeb from "@/companies/Wakeb.vue";
 
 <template>
   <section class="sec slide-enter">
-    <div>
-      <Ayvo />
-      <DownLeftArrow />
-      <Wakeb />
-      <DownLeftArrow />
-      <Grapvine />
-      <DownLeftArrow />
-    </div>
-    <div>
-      <Hectar />
-      <DownLeftArrow />
-      <Dream />
-      <DownRightArrow />
-      <MegaSoft />
-      <DownLeftArrow />
-      <Sable />
-      <DownRightArrow />
-    </div>
+    <Ayvo />
+    <FlowArrow direction="right" />
+    <Wakeb />
+    <FlowArrow direction="left" />
+    <Grapvine />
+    <FlowArrow direction="right" />
+    <Hectar />
+    <FlowArrow direction="left" />
+    <Dream />
+    <FlowArrow direction="right" />
+    <MegaSoft />
+    <FlowArrow direction="left" />
+    <Sable />
+    <FlowArrow direction="right" />
     <ITGoals />
   </section>
 </template>
