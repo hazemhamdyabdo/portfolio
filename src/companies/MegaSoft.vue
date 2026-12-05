@@ -2,7 +2,7 @@
   <section class="center">
     <div class="img" relative mb-30>
       <div b="~ solid 2">
-        <img src="@/assets/payiano.png" alt="Payiano client work at MegaSoft" />
+        <img src="@/assets/MegaSoft.png" alt="MegaSoft IT Consulting homepage" />
       </div>
       <div class="two" absolute></div>
       <div class="three" absolute></div>
@@ -23,8 +23,7 @@
       </h2>
       <p font-base>
         MegaSoft IT Consulting &amp; Training. I shipped Vue/Nuxt/TypeScript
-        products for clients—including Payiano—and led Vue 2→3 and Webpack→Vite
-        migrations.
+        products and led Vue 2→3 and Webpack→Vite migrations.
       </p>
       <div>
         <h4 third-head>My Responsibilities</h4>
@@ -46,8 +45,7 @@
             user experience.
           </li>
           <li>
-            Delivered polished SPA, SSR, and static pages, including client work
-            for Payiano.
+            Delivered polished SPA, SSR, and static pages.
           </li>
           <li>
             Led frontend migrations: Vue 2 → Vue 3, and Webpack → Vite for

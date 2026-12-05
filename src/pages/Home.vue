@@ -56,7 +56,7 @@ import { profile } from "@/content/profile";
       <LinkPreview class="font-bold" url="https://www.megasoft.com.eg/"
         >MegaSoft</LinkPreview
       >
-      (Vue 2→3 and Webpack→Vite migrations, including Payiano), and
+      (Vue 2→3 and Webpack→Vite migrations), and
       <a
         class="font-bold cursor-pointer"
         dark:text-white

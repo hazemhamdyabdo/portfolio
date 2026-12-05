@@ -2,7 +2,7 @@
   <section class="center">
     <div class="img" relative mb-30>
       <div b="~ solid 2">
-        <img src="@/assets/Dory-home.png" alt="Client product delivered at ITGoals" />
+        <img src="@/assets/ITGoals.png" alt="ITGoals homepage" />
       </div>
       <div class="two" absolute></div>
       <div class="three" absolute></div>

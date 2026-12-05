@@ -232,7 +232,7 @@ export const experience: Experience[] = [
     date: "May 2022 – Mar 2024",
     url: "https://www.megasoft.com.eg/",
     description:
-      "IT consulting studio shipping modern Vue/Nuxt products for clients—including Payiano, a digital payments platform. Work covered SPA and SSR delivery, REST integrations, and frontend modernization.",
+      "IT consulting studio shipping modern Vue/Nuxt products. Work covered SPA and SSR delivery, REST integrations, and frontend modernization.",
     responsibilities: [
       {
         title:
@@ -252,7 +252,7 @@ export const experience: Experience[] = [
       },
       {
         title:
-          "Delivered polished SPA, SSR, and static pages, including client work for Payiano.",
+          "Delivered polished SPA, SSR, and static pages.",
       },
       {
         title: "Led major frontend modernization initiatives:",
