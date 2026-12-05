@@ -47,18 +47,18 @@ function palette(): Palette {
   if (isDark.value) {
     return {
       stroke: "rgba(226, 232, 240, 0.2)",
-      glow: "rgba(251, 207, 232, 0.28)",
-      petal: "rgba(251, 182, 206, 0.42)",
-      center: "rgba(253, 224, 171, 0.62)",
+      glow: "rgba(255, 255, 255, 0.28)",
+      petal: "rgba(255, 255, 255, 0.42)",
+      center: "rgba(255, 255, 255, 0.7)",
       fade: "rgba(5, 5, 5, 0.16)",
     };
   }
 
   return {
     stroke: "rgba(71, 85, 105, 0.22)",
-    glow: "rgba(190, 24, 93, 0.18)",
-    petal: "rgba(190, 24, 93, 0.34)",
-    center: "rgba(180, 83, 9, 0.42)",
+    glow: "rgba(15, 23, 42, 0.16)",
+    petal: "rgba(255, 255, 255, 0.72)",
+    center: "rgba(226, 232, 240, 0.9)",
     fade: "rgba(242, 242, 242, 0.18)",
   };
 }
