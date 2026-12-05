@@ -2,7 +2,7 @@
   <section class="center">
     <div class="img" relative mb-30>
       <div b="~ solid 2">
-        <img src="@/assets/Dory-home.png" alt="Dory home-page" />
+        <img src="@/assets/payiano.png" alt="Payiano client work at MegaSoft" />
       </div>
       <div class="two" absolute></div>
       <div class="three" absolute></div>
@@ -10,43 +10,48 @@
     </div>
 
     <div font-base flex="~ col" gap-3 pt-5 class="main">
-      <h2>
+      <h2 dark:text-white font-600>
         <a
-          href="https://www.dorysoftware.com/"
-          n-link-text
-          font-700
+          href="https://www.megasoft.com.eg/"
+          dark:n-link-text
           target="_blank"
           rel="noopener noreferrer"
-          >@DorySoftware</a
         >
-        <span op60 text-sm font-500 ml-2>Jan 2022 – May 2022</span>
+          @MegaSoft
+        </a>
+        <span op60 text-sm font-500 ml-2>May 2022 – Mar 2024</span>
       </h2>
-      <p>
-        Custom software studio delivering practical business apps. I shipped
-        e-commerce, booking, and real-estate experiences with shared UI kits and
-        charting.
+      <p font-base>
+        MegaSoft IT Consulting &amp; Training. I shipped Vue/Nuxt/TypeScript
+        products for clients—including Payiano—and led Vue 2→3 and Webpack→Vite
+        migrations.
       </p>
-      <div font-base space-y-2>
-        <h3 text-white font-700>My Responsibilities</h3>
-        <ul list-circle space-y-3>
+      <div>
+        <h4 third-head>My Responsibilities</h4>
+        <ul font-base list-circle space-y-2>
           <li>
-            Developed web applications including e-commerce, booking systems,
-            and real estate platforms.
+            Collaborated with a team of developers to integrate RESTful APIs
+            into web applications.
           </li>
           <li>
-            Built reusable UI components such as data tables, form wizards, and
-            shared utilities to accelerate delivery.
+            Utilized JavaScript, Vue.js, Tailwind CSS, and Nuxt.js to develop
+            cutting-edge web applications.
           </li>
           <li>
-            Implemented data visualization using Highcharts, AmCharts, and
-            Chart.js.
+            Implemented a responsive, mobile-first approach and strategy across
+            platforms.
           </li>
           <li>
-            Conducted code reviews and supported junior developers.
+            Assessed UX and UI designs for technical feasibility and polished
+            user experience.
           </li>
           <li>
-            Worked closely with design teams to deliver consistent,
-            user-friendly interfaces.
+            Delivered polished SPA, SSR, and static pages, including client work
+            for Payiano.
+          </li>
+          <li>
+            Led frontend migrations: Vue 2 → Vue 3, and Webpack → Vite for
+            faster builds and better developer experience.
           </li>
         </ul>
       </div>
@@ -63,7 +68,6 @@
   margin: 0 auto;
 }
 .img {
-  // width: auto;
   & img {
     max-width: 620px;
     height: 320px;
@@ -72,7 +76,7 @@
   .three,
   .four {
     top: 0rem;
-    width: 620px;
+    width: 532px;
     height: 320px;
   }
 

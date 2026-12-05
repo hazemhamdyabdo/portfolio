@@ -2,7 +2,7 @@
   <section class="center">
     <div class="img" relative mb-30>
       <div b="~ solid 2">
-        <img src="@/assets/payiano.png" alt="Payaino Landing-page" />
+        <img src="@/assets/Dory-home.png" alt="Client product delivered at ITGoals" />
       </div>
       <div class="two" absolute></div>
       <div class="three" absolute></div>
@@ -10,39 +10,40 @@
     </div>
 
     <div font-base flex="~ col" gap-3 pt-5 class="main">
-      <h2 dark:text-white font-600>
-        <a href="https://payiano.com/" dark:n-link-text target="_blank" rel="noopener noreferrer">
-          @Payiano
-        </a>
-        <span op60 text-sm font-500 ml-2>May 2022 – Mar 2024</span>
+      <h2>
+        <a
+          href="https://itgoals.com/"
+          n-link-text
+          font-700
+          target="_blank"
+          rel="noopener noreferrer"
+          >@ITGoals</a
+        >
+        <span op60 text-sm font-500 ml-2>Jan 2022 – May 2022</span>
       </h2>
-      <p font-base>
-        Digital payments platform for merchants, corporates, and individuals.
-        I owned modern Vue/Nuxt/TypeScript delivery and led major frontend
-        modernization work.
+      <p>
+        Software outsourcing partner in Riyadh. I shipped e-commerce, booking,
+        and real-estate experiences with shared UI kits and charting.
       </p>
-      <div>
-        <h4 third-head>My Responsibilities</h4>
-        <ul font-base list-circle space-y-2>
+      <div font-base space-y-2>
+        <h3 text-white font-700>My Responsibilities</h3>
+        <ul list-circle space-y-3>
           <li>
-            Developed modern web applications using Vue.js, Nuxt.js, Tailwind
-            CSS, and TypeScript.
+            Developed web applications including e-commerce, booking systems,
+            and real estate platforms.
           </li>
           <li>
-            Integrated multiple RESTful APIs to deliver scalable payment and
-            merchant workflows.
+            Built reusable UI components such as data tables, form wizards, and
+            shared utilities to accelerate delivery.
           </li>
           <li>
-            Collaborated with UX/UI teams to keep implementations feasible and
-            polished.
+            Implemented data visualization using Highcharts, AmCharts, and
+            Chart.js.
           </li>
+          <li>Conducted code reviews and supported junior developers.</li>
           <li>
-            Led frontend migrations: Vue 2 → Vue 3, and Webpack → Vite for faster
-            builds and better developer experience.
-          </li>
-          <li>
-            Refactored Pinia state management and caching strategies—improving
-            load time and cutting unnecessary API traffic.
+            Worked closely with design teams to deliver consistent,
+            user-friendly interfaces.
           </li>
         </ul>
       </div>
@@ -59,7 +60,6 @@
   margin: 0 auto;
 }
 .img {
-  // width: auto;
   & img {
     max-width: 620px;
     height: 320px;
@@ -68,7 +68,7 @@
   .three,
   .four {
     top: 0rem;
-    width: 532px;
+    width: 620px;
     height: 320px;
   }
 

@@ -1,6 +1,7 @@
 <script setup lang="ts">
-import Payaino from "@/companies/Payiano.vue";
-import Dory from "@/companies/Dory.vue";
+import Ayvo from "@/companies/Ayvo.vue";
+import MegaSoft from "@/companies/MegaSoft.vue";
+import ITGoals from "@/companies/ITGoals.vue";
 import Sable from "@/companies/Sable.vue";
 import DownLeftArrow from "@/components/DownLeftArrow.vue";
 import DownRightArrow from "@/components/DownRightArrow.vue";
@@ -13,6 +14,8 @@ import Wakeb from "@/companies/Wakeb.vue";
 <template>
   <section class="sec slide-enter">
     <div>
+      <Ayvo />
+      <DownLeftArrow />
       <Wakeb />
       <DownLeftArrow />
       <Grapvine />
@@ -23,12 +26,12 @@ import Wakeb from "@/companies/Wakeb.vue";
       <DownLeftArrow />
       <Dream />
       <DownRightArrow />
-      <Payaino />
+      <MegaSoft />
       <DownLeftArrow />
       <Sable />
       <DownRightArrow />
     </div>
-    <Dory />
+    <ITGoals />
   </section>
 </template>
 

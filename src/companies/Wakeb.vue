@@ -15,7 +15,7 @@ const responsibilities = [
     <div class="brand-panel" aria-hidden="true">
       <div class="brand-glow" />
       <div class="brand-content">
-        <p class="brand-kicker">Current role</p>
+        <p class="brand-kicker">Previous role</p>
         <h2 class="brand-name">WAKEB</h2>
         <p class="brand-tag">
           AI · Data visualization · Real-time maps &amp; charts
@@ -36,7 +36,7 @@ const responsibilities = [
           @Wakeb_Data
         </a>
         <span class="role-meta" op60 text-sm font-500 ml-2>
-          Senior Frontend · Jul 2024 – Present
+          Senior Frontend · Jul 2024 – Aug 2026
         </span>
       </h3>
       <p font-base>

@@ -21,11 +21,12 @@ import { profile } from "@/content/profile";
     <p font-base>
       Hey, I am <strong font-900>{{ profile.name }}</strong> — a
       <strong font-900>Senior Frontend Engineer</strong> with
-      <strong font-900>5+ years</strong> building scalable web apps in
-      <strong font-900>Vue.js</strong>, <strong font-900>React</strong>, and
-      <strong font-900>TypeScript</strong>. I focus on frontend architecture,
-      reusable component systems, data visualization, and large-scale
-      migrations.
+      <strong font-900>nearly 5 years</strong> building scalable web apps in
+      <strong font-900>React</strong>, <strong font-900>Next.js</strong>,
+      <strong font-900>Vue.js</strong>, and
+      <strong font-900>TypeScript</strong>, now extending into full-stack and
+      AI products. I focus on frontend architecture, reusable component
+      systems, RAG agents, and large-scale migrations.
     </p>
     <CountDown />
     <p font-base>
@@ -34,32 +35,36 @@ import { profile } from "@/content/profile";
         :width="400"
         :height="150"
         class="font-bold"
-        url="https://wakeb.tech/"
+        url="https://ayvo.ai/"
       >
-        Wakeb
+        Ayvo
       </LinkPreview>
-      — designing enterprise Vue/TypeScript systems, interactive maps &amp;
-      charts, real-time streaming UIs, and a reusable map package shared across
-      products.
+      — owning an AI-powered omnichannel communication platform and Mojtama, a
+      multi-tenant property product, across React/Next.js, NestJS, RAG agents,
+      and React Native.
     </p>
     <p font-base>
       Previously at
+      <LinkPreview class="font-bold" url="https://wakeb.tech/">
+        Wakeb
+      </LinkPreview>
+      (enterprise Vue/TypeScript systems, maps, charts, and real-time UIs),
       <LinkPreview class="font-bold" url="https://hectarplus.io/">
         Hectar
       </LinkPreview>
       (component systems, Vitest, GitHub Actions CI/CD),
-      <LinkPreview class="font-bold" url="https://payiano.com/"
-        >Payiano</LinkPreview
+      <LinkPreview class="font-bold" url="https://www.megasoft.com.eg/"
+        >MegaSoft</LinkPreview
       >
-      (Vue 2→3 and Webpack→Vite migrations for a payments platform), and
+      (Vue 2→3 and Webpack→Vite migrations, including Payiano), and
       <a
         class="font-bold cursor-pointer"
         dark:text-white
         style="text-decoration: none"
-        href="https://www.dorysoftware.com/"
+        href="https://itgoals.com/"
         target="_blank"
         rel="noopener noreferrer"
-        >Dory Software</a
+        >ITGoals</a
       >
       (e-commerce, booking, and real-estate apps with charting and shared UI
       kits).
